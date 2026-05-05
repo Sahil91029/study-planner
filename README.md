@@ -28,7 +28,7 @@ Smart Study Planner is a React-based productivity web app that helps users manag
 
 ## 🌐 Live Demo
 
-👉 Coming soon (deployment in progress)
+👉 https://study-planner-ten-mocha.vercel.app/
 ---
 
 ## 🚀 Run Locally
